@@ -1,0 +1,18 @@
+# 本地环境配置
+.env
+.env.*
+!.env.example
+
+# 编辑器配置
+.vscode/
+.idea/
+
+# 依赖和构建产物
+node_modules/
+dist/
+build/
+
+# 日志和系统文件
+*.log
+.DS_Store
+Thumbs.db
